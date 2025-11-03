@@ -1,0 +1,11 @@
+# Ensure index.html exists; if not, create it
+[ -f index.html ] || echo "<!DOCTYPE html><html><body></body></html>" > index.html
+
+# Append the image just before </body>
+cat <<'EOF' >> index.html
+
+<!-- Feature: team meeting illustration -->
+<img src="https://www.careeraddict.com/uploads/article/58721/illustration-group-people-team-meeting.jpg"
+     alt="Illustration of a group of people in a team meeting"
+     style="max-width:100%; height:auto; display:block; margin:20px auto;">
+EOF
